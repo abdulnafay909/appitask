@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/appitask/static/css/main.a6691f75.css",
+    "main.js": "/appitask/static/js/main.040ede8a.js",
+    "static/media/Frame10.png": "/appitask/static/media/Frame10.c3978d89ed42e61986fd.png",
+    "static/media/s1.png": "/appitask/static/media/s1.99ac72103b8c5fe2610b.png",
+    "static/media/Group10.png": "/appitask/static/media/Group10.eafe36fe68d87c6db877.png",
+    "static/media/Group153.png": "/appitask/static/media/Group153.0dc6078bf6e73dfea648.png",
+    "static/media/Group172.png": "/appitask/static/media/Group172.71ad14c32bc8952c9c13.png",
+    "static/media/Group00.png": "/appitask/static/media/Group00.c43860ac507ab9abb29e.png",
+    "static/media/Group142.png": "/appitask/static/media/Group142.edc84aa825a6d911c577.png",
+    "static/media/s17.png": "/appitask/static/media/s17.26e112f98fe5fc479c1f.png",
+    "static/media/s22.png": "/appitask/static/media/s22.7c2f1510c0e42b401b26.png",
+    "static/media/s44.png": "/appitask/static/media/s44.d5a1e5bc1cb82497fd12.png",
+    "static/media/s55.png": "/appitask/static/media/s55.731c37c674a297350c3b.png",
+    "static/media/s66.png": "/appitask/static/media/s66.4ab34cc96995d8d68b68.png",
+    "static/media/s111.png": "/appitask/static/media/s111.99c06c7ab676e51dd742.png",
+    "static/media/s30.jpg": "/appitask/static/media/s30.74426d8c84315017ed1f.jpg",
+    "static/media/s5.jpg": "/appitask/static/media/s5.b738963f0400e681cb17.jpg",
+    "static/media/Group32.png": "/appitask/static/media/Group32.66a07796573ebacbfe44.png",
+    "index.html": "/appitask/index.html",
+    "main.a6691f75.css.map": "/appitask/static/css/main.a6691f75.css.map",
+    "main.040ede8a.js.map": "/appitask/static/js/main.040ede8a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6691f75.css",
+    "static/js/main.040ede8a.js"
+  ]
+}
